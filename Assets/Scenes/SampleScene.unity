@@ -435,7 +435,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1038702524}
-  - component: {fileID: 1038702523}
+  - component: {fileID: 1038702525}
   m_Layer: 0
   m_Name: DXF Manager
   m_TagString: Untagged
@@ -443,21 +443,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1038702523
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1038702522}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e7f8da55ae550e4987bff6dfadc9eb0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  wallHeight: 3
-  wallThickness: 0.2
-  wallMaterial: {fileID: 0}
 --- !u!4 &1038702524
 Transform:
   m_ObjectHideFlags: 0
@@ -473,6 +458,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1038702525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1038702522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aaff4a3f5635cb47982fd7809cc6135, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fileName: TestBungalow.dxf
+  loadOnStart: 1
+  wallHeight: 3
+  wallThickness: 0.2
+  closeWallCorners: 1
+  createFloor: 1
+  floorThickness: 0.1
+  floorMargin: 0.15
+  addColliders: 0
+  fitToTargetSize: 0
+  targetWidth: 20
+  targetDepth: 20
+  preserveAspectRatio: 1
+  useDrawingUnits: 1
+  unitScaleOverride: 0
+  flipDrawingY: 0
+  wallLayerPattern: wall|partition|shell
+  ignoreLayerPattern: dim|text|annot|furn|title|defpoint|viewport|northpoint|north[-_
+    ]?arrow|grid|axis|section|detail|hatch
+  useAllLayersWhenNoWallsFound: 1
+  wallMaterial: {fileID: 0}
+  floorMaterial: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
